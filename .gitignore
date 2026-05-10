@@ -1,0 +1,23 @@
+# Rust build output
+/target/
+
+# Pipeline intermediate / output artifacts
+/tmp/
+*.epub
+
+# Pdfium runtime binary (download via setup; see docs/design.md)
+/vendor/
+
+# Sample / user-provided PDFs (large, often copyrighted)
+*.pdf
+
+# Run logs
+*.log
+
+# OS / editor / agent settings
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+.claude/

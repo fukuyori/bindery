@@ -1,0 +1,16 @@
+[package]
+name = "bindery-extract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Stage 2: tagged OCR over layout regions and text post-processing."
+
+[dependencies]
+bindery-ir = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+image = { workspace = true }
+regex = { workspace = true }
+ureq = { workspace = true }

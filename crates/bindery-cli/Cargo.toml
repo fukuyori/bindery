@@ -1,0 +1,22 @@
+[package]
+name = "bindery-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Bindery CLI — drives the PDF→EPUB pipeline."
+
+[[bin]]
+name = "bindery"
+path = "src/main.rs"
+
+[dependencies]
+bindery-ir = { workspace = true }
+bindery-layout = { workspace = true }
+bindery-extract = { workspace = true }
+bindery-epub = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+image = { workspace = true }
+serde_json = { workspace = true }
